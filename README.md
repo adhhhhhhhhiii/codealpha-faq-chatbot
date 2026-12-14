@@ -9,6 +9,9 @@ Inter typography, and a 125% default zoom with an in-header zoom control.
 ## Features
 
 - **Full-screen shell** — fills the viewport at any window size (1440×900 and 1920×1080 tested), no page scroll.
+- **Mobile optimized** — header wraps on narrow screens, inputs use 16px (no iOS auto-zoom),
+  tap targets ≥36px, and the page scrolls vertically with zero horizontal overflow down to 390px.
+  Default zoom is 100% on phones, 125% on desktop.
 - **Zoom control** — `− 125% +` in the header (70%–200%), persisted in `localStorage`.
   Keyboard: `Alt + +` / `Alt + −` / `Alt + 0` (zoom in / out / reset).
 - **Light theme by default** — moon/sun toggle for dark mode (`Ctrl + D`), also persisted.

@@ -271,6 +271,15 @@ button{cursor:pointer;border:none;background:none}
   .mascot{display:none}
   .entry{max-width:92%}
   .controls .pill:not(.tinted) span{display:none}
+  .topbar{flex-wrap:wrap;height:auto;min-height:60px;padding:8px clamp(12px,3vw,20px);row-gap:8px;gap:10px}
+  .brand{flex:0 1 auto;min-width:0;overflow:hidden}
+  .brand-sub{display:none}
+  .top-actions{margin-left:auto;flex-wrap:wrap;justify-content:flex-end;row-gap:6px}
+  .zoom .z-step{height:36px}
+  .zoom .z-val{height:36px;min-width:48px}
+  .composer input.ask{font-size:16px}
+  .sug{font-size:14px;padding:10px 13px}
+  .item{font-size:14px;padding:9px 12px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
@@ -512,7 +521,8 @@ button{cursor:pointer;border:none;background:none}
   (function initZoom() {
     var saved = NaN;
     try { saved = parseFloat(localStorage.getItem(ZOOM_KEY)); } catch (e) {}
-    applyZoom(isFinite(saved) && saved >= 0.7 && saved <= 2 ? saved : 1.25);
+    var fallback = window.innerWidth < 720 ? 1 : 1.25;
+    applyZoom(isFinite(saved) && saved >= 0.7 && saved <= 2 ? saved : fallback);
   })();
   document.getElementById("btnZoomIn").addEventListener("click", function () { stepZoom(1); });
   document.getElementById("btnZoomOut").addEventListener("click", function () { stepZoom(-1); });
