@@ -30,6 +30,19 @@ python -m http.server 8000
 # then visit http://127.0.0.1:8000/
 ```
 
+## Desktop app (PyQt6)
+
+The `pyqt/` folder is the desktop version of this same assistant — a PyQt6 app with the
+identical LexiBridge theme (light by default, `Ctrl+D` dark toggle), NLTK + scikit-learn
+FAQ matching, suggestion tabs, character counter and a 60-test pytest suite.
+
+```powershell
+cd pyqt
+pip install -r requirements.txt
+python main.py          # launch the app
+python -m pytest tests/ -q   # run the tests (60 passing)
+```
+
 ## Design tokens
 
 | Token | Value |

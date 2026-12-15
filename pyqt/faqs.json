@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "question": "What is CodeAlpha?",
+    "variations": [
+      "Tell me about CodeAlpha",
+      "What kind of organization is CodeAlpha",
+      "What does CodeAlpha do"
+    ],
+    "answer": "CodeAlpha is an educational technology organization headquartered in Gomti Nagar, Lucknow, Uttar Pradesh, India. It offers hands-on 4-week virtual internships, QR-verified skill certifications, and career tools such as an ATS resume checker and interview preparation.",
+    "source": "https://codealpha.tech/about"
+  },
+  {
+    "id": 2,
+    "question": "Which internship domains are offered?",
+    "variations": [
+      "What courses are there",
+      "Which tracks can I choose",
+      "What programs do you offer",
+      "List the internship topics"
+    ],
+    "answer": "CodeAlpha offers virtual internships in more than 30 domains, including Frontend, Backend and Full Stack Web Development, Python, Java, C and C++ Programming, Data Science, Machine Learning and Artificial Intelligence, App Development for Android, Flutter and iOS, Cybersecurity, Cloud Computing and DevOps, UI/UX Design, Digital Marketing and Graphic Design.",
+    "source": "https://codealpha.tech/internships"
+  },
+  {
+    "id": 3,
+    "question": "Who is eligible to apply?",
+    "variations": [
+      "Am I eligible for the internship",
+      "Who can apply",
+      "Can beginners join the program",
+      "What are the eligibility criteria"
+    ],
+    "answer": "Applications are open to beginners, students, graduates and self-learners. During the review stage the team checks your domain eligibility and the availability of seats in the track you selected.",
+    "source": "https://codealpha.tech/internships"
+  },
+  {
+    "id": 4,
+    "question": "How do I apply for the internship?",
+    "variations": [
+      "How can I apply",
+      "What is the application process",
+      "Where is the registration form",
+      "Is there a last date to apply"
+    ],
+    "answer": "Open https://codealpha.tech/internships, choose your preferred domain from the 30+ tracks, and submit the registration form at https://forms.gle/s9TW7Tqi3tAQLCu78. You receive an instant confirmation and your application enters the review queue. The website does not publish a fixed last date, so apply as early as possible.",
+    "source": "https://codealpha.tech/internships"
+  },
+  {
+    "id": 5,
+    "question": "How long does the application review take?",
+    "variations": [
+      "When will I hear back after applying",
+      "How much time does the review take",
+      "When is the selection decision made"
+    ],
+    "answer": "Most applications are reviewed within 24 to 48 hours. After the review the team finalizes the selection decision and, if you are selected, sends the official offer letter.",
+    "source": "https://codealpha.tech/internships"
+  },
+  {
+    "id": 6,
+    "question": "How long is the internship?",
+    "variations": [
+      "What is the duration of the program",
+      "How many weeks does it last",
+      "When does the internship end"
+    ],
+    "answer": "Each internship track runs for 4 weeks. The task submission fee is priced for a 1 month internship and a 3 month internship, so longer enrollments can be arranged when you register.",
+    "source": "https://codealpha.tech/internships"
+  },
+  {
+    "id": 7,
+    "question": "Is there a fee, and how much?",
+    "variations": [
+      "How much does it cost",
+      "Do I have to pay money",
+      "What are the charges",
+      "Is the internship free"
+    ],
+    "answer": "Internship participation requires a task submission fee of Rs. 149 for a 1 month internship and Rs. 249 for a 3 month internship. These are task review charges that cover servers, mentors and platform operations. The terms page states that they are not hidden fees and that no personal profit is collected.",
+    "source": "https://codealpha.tech/terms"
+  },
+  {
+    "id": 8,
+    "question": "What is the refund policy?",
+    "variations": [
+      "Can I get my money back",
+      "Do you refund the fee",
+      "What if I want to quit"
+    ],
+    "answer": "Refunds are issued only in the event that CodeAlpha cancels the specific program you enrolled in. Make sure you are committed to the program before making any payment.",
+    "source": "https://codealpha.tech/terms"
+  },
+  {
+    "id": 9,
+    "question": "What do I receive after selection?",
+    "variations": [
+      "Do I get a certificate",
+      "Will I get an offer letter",
+      "What documents will I be given",
+      "Is there a letter of recommendation"
+    ],
+    "answer": "Selected candidates receive an official internship offer letter, which can be downloaded from https://codealpha.tech/download-offer. After successful evaluation you receive an Internship Completion Certificate and a Letter of Recommendation, both carrying a unique Certificate ID with QR verification.",
+    "source": "https://codealpha.tech/internships"
+  },
+  {
+    "id": 10,
+    "question": "How are the internship tasks assigned?",
+    "variations": [
+      "Where do I find my assignments",
+      "How do I get the projects",
+      "Who gives me the tasks"
+    ],
+    "answer": "Once onboarding is completed, internship tasks are assigned through the student dashboard. The project requirements, learning resources and the task timeline are shared with you at that stage.",
+    "source": "https://codealpha.tech/internships"
+  },
+  {
+    "id": 11,
+    "question": "How do I submit my work?",
+    "variations": [
+      "Where do I upload my project",
+      "How do I hand in the assignments",
+      "What is the submission process"
+    ],
+    "answer": "Submit your completed project and deliverables through the student dashboard. Submission methods vary depending on the internship domain, so follow the instructions for your track, generate the evaluation request, and make sure every repository or drive link you share is accessible.",
+    "source": "https://codealpha.tech/internships"
+  },
+  {
+    "id": 12,
+    "question": "How is my work evaluated?",
+    "variations": [
+      "Who checks my project",
+      "How do I pass the internship",
+      "What are the evaluation criteria"
+    ],
+    "answer": "Submitted work is checked for project authenticity, deliverables and task completion. Certificates are issued only after successful completion of tasks and a positive performance evaluation by the mentors, and only successfully completed projects proceed to certification.",
+    "source": "https://codealpha.tech/terms"
+  },
+  {
+    "id": 13,
+    "question": "How do I verify a certificate?",
+    "variations": [
+      "Is the certificate genuine",
+      "How can an employer check my certificate",
+      "Where do I enter the certificate ID"
+    ],
+    "answer": "Anyone can authenticate an internship certificate at https://codealpha.tech/verification or a skill certificate at https://codealpha.tech/certification-center using the unique Certificate ID or the QR code printed on the certificate.",
+    "source": "https://codealpha.tech/"
+  },
+  {
+    "id": 14,
+    "question": "How do I contact support?",
+    "variations": [
+      "What is the phone number",
+      "What is the email address",
+      "Who do I write to for help",
+      "Where is your office"
+    ],
+    "answer": "Email support@codealpha.tech, call +91-522-3369892, or use the form at https://codealpha.tech/contact. The office address is Gomti Nagar, Lucknow, Uttar Pradesh 226010, India.",
+    "source": "https://codealpha.tech/contact"
+  },
+  {
+    "id": 15,
+    "question": "What are the office hours?",
+    "variations": [
+      "When are you open",
+      "What are your working hours",
+      "When can I call the office"
+    ],
+    "answer": "[PLACEHOLDER: office hours]\nThe CodeAlpha website does not publish office hours. Until they are confirmed, write to support@codealpha.tech or call +91-522-3369892.",
+    "source": "https://codealpha.tech/contact"
+  }
+]

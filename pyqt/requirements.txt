@@ -1,0 +1,4 @@
+PyQt6>=6.6
+nltk>=3.8
+scikit-learn>=1.4
+pytest>=8.0
